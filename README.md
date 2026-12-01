@@ -1,38 +1,28 @@
 # Abishek M
 
-I deliver production AI systems: voice agents connected to business data, document-processing services and personal software for retrieval and operational workflows.
+I build voice agents and the products around them: the tools they call, the records they write, and the screens people use. Right now that means Tamil and Tanglish voice agents on LiveKit and Sarvam.
 
-Based in Chennai. My official role at cluBITS Solutions is **Graduate Engineering Trainee (GET)**, with an **Applied AI engineering** focus, since August 2025. I joined as a full-stack intern on 23 January 2025 and transitioned in August 2025.
+Until November 2026 I was an AI Engineer at cluBITS Solutions in Chennai, where I joined as an intern in January 2025. Most of what I built started as a business need from the founder, sometimes a drawing in his notebook. I turned it into a proof of concept, then into the product in the team's stack, tested it myself and took it through senior review to production.
 
-## Delivered work
+**Open to AI Engineer, Voice AI and Forward Deployed roles anywhere in India or remote. Available immediately.**
 
-- **Voice agents:** designed 15 ElevenLabs agents across two workspaces for candidate interviews, dental appointments and insurance verification.
-- **SQL-backed MCP integrations:** implemented most of an 11-tool MCP-over-SSE server on Azure App Service, connecting agents to patient, appointment, availability and eligibility data.
-- **Real-time voice prototyping:** built a local Azure Voice Live API (GPT Realtime) gateway with a browser client and a telephony-codec transport adapter, wired to a stdio MCP tool server; verified sub-100ms barge-in playback purge and live tool round-trips end to end.
-- **Post-call AI reporting:** built an ElevenLabs skill-coach agent and a Claude Sonnet (Azure AI Foundry) scoring pipeline that renders a 14-metric, 3-mode interactive report through a deterministic template engine, not model-generated HTML.
-- **Document translation:** delivered PDF, DOCX, XLSX and PPTX translation through Dockerized FastAPI pipelines with caching, cost tracking and recovery; ran a zero-diff production database migration (19 tables, 45 stored procedures) ahead of cutover; developed a priced commercial proposal.
-- **Reliability and debugging:** investigated agent failures using Phoenix traces and 474 conversations, closed a SQL-injection bypass, contributed to multi-provider LLM failover, and audited 105 queries across 22 ATS controllers for multi-tenant RBAC, cutting an employee-lookup query from a 15-second timeout to 758ms.
-- **Full-stack delivery:** internal HR workflows, ATS features and concurrent part-time freelance talent-marketplace work.
+## What I've built
 
-## Selected systems
+- **Voice agents for a US dental-technology partner.** A front-desk agent tested with real patients at a US dental practice, booking and rescheduling through MCP tools and saving the outcome before the caller hangs up. An insurance-verification agent built into the partner's product that calls insurance representatives for the codes their RPA bot missed. A skill-coach agent behind a paid experience lab the partner sold to dental offices at $50 per call.
+- **The MCP server behind them.** 11 SQL-backed tools on Azure, one deployment shared by two ElevenLabs workspaces, with a tool-call debugger, an outbound call queue and provider fallback.
+- **Post-call analytics, reused three times.** First for calls a team made by hand, then interview and skill reports for hiring agents, then the skill coach after I moved it from ElevenLabs to Azure Voice Live (Twilio audio conversion, server-side VAD, barge-in under 100 ms).
+- **A document translator** across Azure, DeepL, Google and a FastAPI service that keeps PDF, Word, Excel and PowerPoint layouts intact. Cut its quota query from a 15 s timeout to 119 ms. One enterprise client signed.
+- **An applicant tracking system** built from the founder's hiring flows, with AI phone screens graded by an LLM judge that quotes the candidate's answers.
 
-| System | What it delivers | Evidence |
-| --- | --- | --- |
-| Azure Voice Live + MCP | Real-time voice gateway on Azure's Voice Live API (GPT Realtime), wired to a stdio MCP tool server. | [Case study](https://tentaciopro.github.io/portfoliov2/work/voice-live-mcp/) |
-| Post-call analytics | Post-call audio scored by Claude Sonnet on Azure AI Foundry, rendered through a deterministic template engine. | [Case study](https://tentaciopro.github.io/portfoliov2/work/post-call-analytics/) |
-| Reel-finder | Canonical ingestion, deduplication, SQLite FTS5, multilingual embeddings and reciprocal-rank fusion for saved-content search. | [Case study](https://tentaciopro.github.io/portfoliov2/work/reel-finder/) |
-| Local-first ledger | Staging, reconciliation, saved review decisions, undo and backup/restore in a local application. | [Case study](https://tentaciopro.github.io/portfoliov2/work/local-ledger/) |
-| SafeSupport | Retrieval-grounded support triage, response drafting, escalation rules and an evaluation harness. | [Source](https://github.com/TentacioPro/SafeSupport) |
-| AgenticLoop | A spec-driven operational workflow for coding agents, evolved from published practices. | [Source](https://github.com/TentacioPro/AgenticLoop) |
+## Now
 
-Professional and personal systems are production work. Case studies describe their scope, contribution boundaries, verification and remaining work; production status does not imply public SaaS scale or completed model-quality evaluation. Private data and source remain private.
+- [**voice-agent-architecture**](https://github.com/TentacioPro/voice-agent-architecture): NammaKural, a Tamil civic grievance voice agent. Tested under dropped links, jitter and burst loss; the caller's link recovers in 320–450 ms. Code, not the LLM, decides when a complaint is final.
+- [**nammakural-studio**](https://github.com/TentacioPro/nammakural-studio): the voice-agent studio it grew out of, on LiveKit Agents.
 
-I direct coding-agent implementation, review changes, debug integrations and verify delivered behavior. Upstream tools and forks retain their original authorship.
+## How I work
 
-**AI and integrations:** ElevenLabs, MCP, LangGraph, LangChain, LLM APIs and Arize Phoenix.  
-**Engineering:** Python, JavaScript/TypeScript, SQL, FastAPI, React, Node.js, MongoDB, Redis, Docker and Azure.  
-**Delivery workflow:** Claude Code, Codex, scoped context, code review and runtime verification.
+I direct Claude Code, Codex, Antigravity and Kiro from one tool-neutral instruction file and skills kept in git, so any agent can pick up the work. I started with [AgenticLoop](https://github.com/TentacioPro/AgenticLoop), a strict test-first loop, and as models got better trimmed it to a few Markdown files per project, each with a version and a SHA-256 content hash so a new session knows it is reading the current state.
 
-Seeking Applied AI, GenAI, voice-agent, integration and suitable implementation/FDE opportunities in Tamil Nadu, Bengaluru, Hyderabad or India-remote teams with suitable IST hours.
+**Stack:** Python, FastAPI, Node.js, React, SQL Server, Docker, Azure · ElevenLabs, LiveKit, Azure Voice Live, Sarvam, Twilio, MCP, LangGraph
 
 [Portfolio](https://tentaciopro.github.io/portfoliov2/) · [LinkedIn](https://www.linkedin.com/in/abishek-maharajan/) · abishekmdev@gmail.com
