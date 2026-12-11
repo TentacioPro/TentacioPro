@@ -3,6 +3,7 @@
 Applied AI engineer in Chennai. I build real-time voice agents that listen in Tamil, Tanglish and English, and the systems around them: the tools they call, the records they write, and the screens people use.
 
 **Open to AI Engineer, Voice AI and Forward Deployed roles anywhere in India or remote. Available now.**
+
 [abishek.pro](https://abishek.pro/?utm_source=github&utm_medium=readme&utm_campaign=job_search) · [LinkedIn](https://www.linkedin.com/in/abishek-maharajan/) · abishekmdev@gmail.com
 
 ## Now
@@ -28,4 +29,5 @@ I direct Claude Code, Codex, Antigravity and Kiro from one tool-neutral instruct
 **Stack:** Python, FastAPI, LangGraph, Node.js, React, SQL Server, Docker, Azure · LiveKit, Sarvam, ElevenLabs, Azure Voice Live, Twilio, MCP
 
 **Writing:** [When "sari" is not yes](https://abishek.pro/writing/when-sari-is-not-yes/?utm_source=github&utm_medium=readme&utm_campaign=job_search), on why a Tamil voice agent shouldn't treat a casual "okay" as yes.
+
 **Paper:** [Detection of Sybil Attacks in VANET using a Transformer–CNN hybrid](https://ieeexplore.ieee.org/document/11011841), IEEE ICDSAAI 2025.
